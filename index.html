@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کافه جلفا - تجربه قهوه ممتاز در اصفهان</title>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="coffee-animation">
+            <div class="coffee-cup-loading">
+                <div class="coffee-liquid"></div>
+            </div>
+            <div class="steam-particles">
+                <div class="steam-particle"></div>
+                <div class="steam-particle"></div>
+                <div class="steam-particle"></div>
+            </div>
+        </div>
+        <div class="loading-text" id="loadingText">در حال آماده‌سازی تجربه عالی شما...</div>
+        <div class="loading-progress-container">
+            <div class="loading-progress"></div>
+        </div>
+    </div>
+
+    <!-- Language Toggle -->
+    <button class="language-toggle" id="langToggle" onclick="toggleLanguage()">EN</button>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo" id="navLogo">☕ کافه جلفا</div>
+            <ul class="nav-links">
+                <li><a href="#home" id="navHome">خانه</a></li>
+                <li><a href="#about" id="navAbout">درباره ما</a></li>
+                <li><a href="#services" id="navServices">خدمات</a></li>
+                <li><a href="#menu" onclick="showMenuPage()" id="navMenu">منو</a></li>
+                <li><a href="#contact" id="navContact">تماس</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="main-container" id="mainContainer">
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-content">
+                <h1 class="hero-title" id="heroTitle">کافه جلفا</h1>
+                <p class="hero-subtitle" id="heroSubtitle">تجربه قهوه ممتاز در قلب اصفهان</p>
+                <p class="hero-description" id="heroDescription">
+                    در محله تاریخی جلفا، ما بهترین قهوه‌های دنیا را با عطر و طعمی بی‌نظیر برای شما آماده می‌کنیم. 
+                    فضایی گرم و دوستانه برای لحظات خوش شما.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn-primary" onclick="showMenuPage()" id="heroMenuBtn">مشاهده منو</a>
+                    <a href="#about" class="btn-secondary" id="heroAboutBtn">درباره ما</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <h2 class="section-title" id="aboutTitle">درباره کافه جلفا</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3 id="aboutSubtitle">داستان ما</h3>
+                        <p id="aboutText">
+                            کافه جلفا در سال ۱۳۹۸ در قلب محله تاریخی جلفا اصفهان تأسیس شد. ما با هدف ارائه بهترین قهوه‌های دنیا و خلق فضایی گرم و صمیمی برای مشتریان عزیزمان فعالیت خود را آغاز کردیم.
+                            <br><br>
+                            تیم ما متشکل از بهترین باریستاهای ایران است که با عشق و دقت، هر فنجان قهوه را برای شما آماده می‌کنند. ما از بهترین دانه‌های قهوه جهان استفاده می‌کنیم و همه محصولاتمان تازه و با کیفیت هستند.
+                        </p>
+                    </div>
+                    <div class="about-image">☕</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+            <div class="container">
+                <h2 class="section-title" id="servicesTitle">خدمات ما</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">☕</div>
+                        <h3 class="service-title" id="service1Title">قهوه تخصصی</h3>
+                        <p class="service-description" id="service1Desc">انواع قهوه‌های تخصصی با بهترین دانه‌های جهان</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🍰</div>
+                        <h3 class="service-title" id="service2Title">شیرینی و کیک</h3>
+                        <p class="service-description" id="service2Desc">انواع کیک و شیرینی تازه و خانگی</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🥪</div>
+                        <h3 class="service-title" id="service3Title">صبحانه و ناهار</h3>
+                        <p class="service-description" id="service3Desc">غذاهای سالم و خوشمزه برای تمام وعده‌ها</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🚚</div>
+                        <h3 class="service-title" id="service4Title">سرویس بیرون بر</h3>
+                        <p class="service-description" id="service4Desc">تحویل سریع و رایگان در سراسر اصفهان</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎉</div>
+                        <h3 class="service-title" id="service5Title">مهمانی خصوصی</h3>
+                        <p class="service-description" id="service5Desc">برگزاری جشن‌ها و مهمانی‌های خصوصی</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">📚</div>
+                        <h3 class="service-title" id="service6Title">فضای مطالعه</h3>
+                        <p class="service-description" id="service6Desc">محیط آرام و مناسب برای مطالعه و کار</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Preview Section -->
+        <section class="menu-preview-section">
+            <div class="container">
+                <h2 class="section-title" id="menuPreviewTitle">منوی ما</h2>
+                <div class="menu-categories">
+                    <div class="menu-category-card" onclick="showMenuPage('hot-drinks')">
+                        <div class="category-icon">☕</div>
+                        <h3 class="category-name" id="hotDrinksTitle">نوشیدنی‌های گرم</h3>
+                        <p class="category-count" id="hotDrinksCount">۱۵ آیتم</p>
+                    </div>
+                    <div class="menu-category-card" onclick="showMenuPage('cold-drinks')">
+                        <div class="category-icon">🧊</div>
+                        <h3 class="category-name" id="coldDrinksTitle">نوشیدنی‌های سرد</h3>
+                        <p class="category-count" id="coldDrinksCount">۱۲ آیتم</p>
+                    </div>
+                    <div class="menu-category-card" onclick="showMenuPage('desserts')">
+                        <div class="category-icon">🍰</div>
+                        <h3 class="category-name" id="dessertsTitle">دسرها</h3>
+                        <p class="category-count" id="dessertsCount">۱۰ آیتم</p>
+                    </div>
+                    <div class="menu-category-card" onclick="showMenuPage('food')">
+                        <div class="category-icon">🥪</div>
+                        <h3 class="category-name" id="foodTitle">غذا</h3>
+                        <p class="category-count" id="foodCount">۸ آیتم</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <h2 class="section-title" id="contactTitle" style="color: var(--warm-white);">تماس با ما</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4 id="addressTitle">آدرس</h4>
+                                <p id="addressText">اصفهان، جلفا، خیابان نظر شرقی، پلاک ۴۵</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4 id="phoneTitle">تلفن</h4>
+                                <p>۰۳۱-۳۲۱۴۵۶۷۸</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🕐</div>
+                            <div>
+                                <h4 id="hoursTitle">ساعات کاری</h4>
+                                <p id="hoursText">روزانه ۸:۰۰ تا ۲۴:۰۰</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <h4 id="emailTitle">ایمیل</h4>
+                                <p>info@jolfacafe.ir</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="map-placeholder">🗺️</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Menu Page -->
+    <div class="menu-page" id="menuPage">
+        <div class="container">
+            <div class="menu-header">
+                <h1 class="section-title" id="menuPageTitle">منوی کافه جلفا</h1>
+                <button class="btn-secondary" onclick="showHomePage()" id="backToHomeBtn">بازگشت به خانه</button>
+            </div>
+            
+            <div class="menu-filters">
+                <button class="filter-btn active" onclick="filterMenu('all')" id="filterAll">همه</button>
+                <button class="filter-btn" onclick="filterMenu('hot-drinks')" id="filterHot">نوشیدنی گرم</button>
+                <button class="filter-btn" onclick="filterMenu('cold-drinks')" id="filterCold">نوشیدنی سرد</button>
+                <button class="filter-btn" onclick="filterMenu('desserts')" id="filterDesserts">دسر</button>
+                <button class="filter-btn" onclick="filterMenu('food')" id="filterFood">غذا</button>
+            </div>
+
+            <div class="menu-items" id="menuItems">
+                <!-- Menu items will be dynamically generated -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Shopping Cart -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3 class="cart-title" id="cartTitle">سبد خرید</h3>
+            <button class="close-cart" onclick="toggleCart()">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p id="emptyCartText" style="text-align: center; color: #666;">سبد خرید شما خالی است</p>
+        </div>
+        <div class="cart-total" id="cartTotal">مجموع: ۰ تومان</div>
+        <button class="checkout-btn" id="checkoutBtn" onclick="checkout()">تکمیل سفارش</button>
+    </div>
+
+    <button class="cart-toggle" onclick="toggleCart()">
+        🛒
+        <span class="cart-count" id="cartCount">0</span>
+    </button>
+
+<script src="./script.js"></script>
+</html>
